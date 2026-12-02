@@ -42,6 +42,7 @@ Modern industrial and environmental monitoring pipelines often conflate raw sens
 
 Together, these modules establish a reproducible, pure-functional pipeline that groups multi-stream telemetry, detects proportional mean deviations, computes weighted system health scores, flags underperforming operational sites, and enforces four-tier access resolution. We also present an end-to-end numerical walkthrough, exported TypeScript contracts, and architectural hardening priorities required for production deployment.
 
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 ### Executive Reference: System Constants & Decision Thresholds
 
@@ -55,12 +56,12 @@ Together, these modules establish a reproducible, pure-functional pipeline that 
 | **Site Flagging Cutoff** | `complianceScore < 60` | `Stage 2` | Appends underperforming site ID to `flaggedSites` |
 | **Health & Carbon Alerts** | $H < 70$ / `carbonTotal > 500` | `Stage 2` | Emits targeted operational remediation recommendations |
 | **Authorization Tiers** | Levels `1` – `4` (`null` default) | `Gate Core` | Resolves operator privilege tier from allowlisted credentials |
-```
+
 <p align="center">
   <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
 </p>
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
-```
+
+
 ## Table of Contents
 
 - [1. System Overview & Architectural Scope](#1-system-overview--architectural-scope)
@@ -77,7 +78,10 @@ Together, these modules establish a reproducible, pure-functional pipeline that 
 - [6. TypeScript Interface & Contract Reference](#6-typescript-interface--contract-reference)
 - [7. Reference & Attribution](#7-reference--attribution)
 
----
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 ## 1. System Overview & Architectural Scope
 
@@ -115,7 +119,7 @@ flowchart LR
     A3 --> B1
     S --> B2
     C --> G1
-```
+
 
 * **Stage 1 (`aggregateStream`, `buildStage1Report`)** ingests discrete `IndustrialRecord` observations across six operational streams (`ENERGY`, `WATER`, `CARBON`, `LABOR`, `COMPLIANCE`, `ASSET`), computes summary statistics (`min`, `max`, `mean`, `lastUpdated`), flags relative deviations exceeding a **20%** threshold around each stream's arithmetic mean, and assigns a coarse report status (`CLEAN`, `WARNING`, `CRITICAL`).
 * **Stage 2 (`scoreCompliance`, `buildStage2Report`)** combines stream-level anomaly density with site-level `SiteProfile` records (incorporating operational status, compliance score, carbon index, and energy efficiency rating) to calculate a composite `systemHealthScore`, aggregate total carbon emissions across the `CARBON` stream, identify sites scoring below a **60** compliance threshold, and emit prescriptive operational recommendations.
@@ -124,7 +128,6 @@ flowchart LR
 <p align="center">
   <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
 </p>
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 ## 2. Stage 1: Stream Aggregation & Relative Deviation Detection
 
@@ -156,6 +159,10 @@ For a telemetry stream $s$ containing $N_s = |\mathcal{R}_s|$ observations $\{x_
    $$\min_s = \min_{i} x_{s,i}, \qquad \max_s = \max_{i} x_{s,i}$$
    The `lastUpdated` field tracks the lexicographically and chronologically greatest ISO-8601 timestamp string observed in $\mathcal{R}_s$.
 
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
+
 3. **Relative Mean Deviation Anomaly Rule:**
 Use code with caution.
 When $\mu_s \neq 0$, each record $x_{s,i}$ is evaluated for proportional dispersion from the stream mean:
@@ -178,7 +185,9 @@ COMPLIANCE	5	EVENTS	CO-3 = 3	1	Deviation $> 20%$
 ASSET	5	%	A-3 = 40	1	Deviation $> 20%$
 Total	$N = 30$	—	6 Outliers	$A_{\text{total}} = 6$	CRITICAL ($6 > 3$)
 
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 3. Stage 2: Composite Compliance Scoring & Site Synthesis
 
@@ -194,7 +203,7 @@ Sensitivity Property: This formulation applies a 2× linear penalty multiplier t
 
 3.2 Composite System Health & Carbon Accounting (buildStage2Report)
 
-Stage 2 synthesizes stream-level telemetry with SiteProfile records (complianceScore, carbonIndex, energyEfficiencyRating, operationalStatus):
+Stage two synthesizes stream-level telemetry with SiteProfile records (complianceScore, carbonIndex, energyEfficiencyRating, operationalStatus):
 • Mean Site Compliance ($\bar{C}_{\text{site}}$):
 Arithmetic mean of site.complianceScore across SITES (defaulting to 100 when empty), rounded to the nearest integer in the output report.
 • Composite System Health Score ($H$):
@@ -219,7 +228,9 @@ $$H = \text{round}\big(0.60 \cdot \bar{C}{\text{site}} + 0.40 \cdot 60\big) = \t
 4. Site Compliance Action:
 Because SITE-B reports complianceScore = 58 < 60, flaggedSites resolves to ['SITE-B'] and triggers a targeted site audit recommendation.
 
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 4. Gate Authorization & Privilege Resolution
 
@@ -235,6 +246,10 @@ Access Code	Resolved AccessLevel	Gate State	Role / Tier Semantics
 
 Every invocation of authorizeGate(code) returns an immutable GateState snapshot stamped with new Date().toISOString().
 
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
+
 5. Methodological Limitations & Engineering Hardening Notes
 
 For scientific rigor and production readiness, five edge cases in the current implementation warrant targeted hardening:
@@ -246,7 +261,9 @@ Hardening Area	Current Behavior	Recommended Production Remediation
 4. Verification Flag & Stream Key Normalization	IndustrialRecord.verified is typed on the record interface but not filtered or weighted during aggregation; stream lookups require exact uppercase keys.	Enforce .toUpperCase() key normalization and add a configurable policy flag to exclude or down-weight verified === false observations.
 5. Gate Credential Security	VALID_CODES are stored as static strings, and resolveAccessLevel defaults to tier 1 if invoked directly outside authorizeGate.	Move credential verification server-side using cryptographic tokens, constant-time comparison, and strict null fallback on unknown inputs.
 
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 6. TypeScript Interface & Contract Reference
 
@@ -300,10 +317,16 @@ accessLevel: AccessLevel | null;
 operatorId: string | null;
 timestamp: string;
 }
-```
-<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 7. Reference & Attribution
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 • Corporate Entity: EARTH—I PTY LTD (Western Australia)
 • Director: Gerard Lamaro
