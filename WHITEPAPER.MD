@@ -7,7 +7,8 @@
 </p>
 
 <h1 align="center">EARTH—I PTY LTD</h1>
-<h3 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h3>
+
+<h1 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h1>
 
 <p align="center">
   <strong>Document Reference:</strong> <code>E1-CONSTELLATION-WHITEPAPER-2026-V1</code> &nbsp;|&nbsp;
@@ -134,6 +135,7 @@ $$A_{\text{total}} = 6 > 3 \implies \text{status} = \texttt{'CRITICAL'}$$
 
 ## 3. Stage 2: Composite Compliance Scoring & Site Synthesis
 
+
 ### 3.1 Stream Anomaly-to-Score Mapping (`scoreCompliance`)
 
 Given an array of `AggregatedStream` objects with total observations $N = \sum_s N_s$ and total anomalies $A = \sum_s A_s$ (where $N > 0$):
@@ -161,6 +163,10 @@ $$\text{carbonTotal} = \mu_{\text{CARBON}} \times N_{\text{CARBON}} \quad (\text
 	• Flagged Sites: Any site where complianceScore < 60 is appended to flaggedSites (in MOCK_SITE_PROFILES, SITE-B at 58 is flagged).
 	• Recommendation Triggers: Conditional rules inspect systemHealthScore < 70, carbonTotal > 500, and flaggedSites.length > 0 to generate actionable remediation notices.
 
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
+
 4. Gate Authorization & Privilege Resolution
 
 The gateCore.ts module models deterministic access control across four discrete privilege tiers (AccessLevel $\in {1, 2, 3, 4}$) resolved from an explicit allowlist table:
@@ -174,6 +180,10 @@ Access Code	Resolved AccessLevel	Gate State	Role / Tier Semantics
 
 Every invocation of authorizeGate(code) returns an immutable GateState snapshot stamped with new Date().toISOString().
 
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
+
 5. Methodological Limitations & Engineering Hardening Notes
 
 For scientific rigor and production readiness, five edge cases in the current implementation warrant targeted hardening:
@@ -185,11 +195,18 @@ Hardening Area	Current Behavior	Recommended Production Remediation
 4. Verification Flag & Stream Key Normalization	IndustrialRecord.verified is typed on the record interface but not filtered or weighted during aggregation; stream lookups require exact uppercase keys.	Enforce .toUpperCase() key normalization and add a configurable policy flag to exclude or down-weight verified === false observations.
 5. Gate Credential Security	VALID_CODES are stored as static strings, and resolveAccessLevel defaults to tier 1 if invoked directly outside authorizeGate.	Move credential verification server-side using cryptographic tokens, constant-time comparison, and strict null fallback on unknown inputs.
 
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 6. Reference & Attribution
 
 • Corporate Entity: EARTH—I PTY LTD (Western Australia)
 • Director: Gerard Lamaro
 • Registrations: ACN 698 220 692  ·  ABN 15 698 220 692
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 • Source Modules: src/logic/industrialReportStage1.ts, src/logic/industrialReportStage2.ts, src/logic/gateCore.ts
