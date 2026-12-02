@@ -1,14 +1,12 @@
-<p align="center">
 <img width="360" alt="EI Constellation Moon Logo" src="https://github.com/user-attachments/assets/70f8b0fc-c8f2-418d-b3c2-c241ec4fb355" />
-</p>
-
-<p align="center">
-  <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
-</p>
 
 <h1 align="center">EARTH—I PTY LTD</h1>
-<h3 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h3>
+<h1 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h1>
 
+```
+
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+```
 <p align="center">
   <strong>Document Reference:</strong> <code>E1-CONSTELLATION-WHITEPAPER-2026-V1</code> &nbsp;|&nbsp;
   <strong>Version:</strong> <code>1.1 (Enhanced Reference Edition)</code> &nbsp;|&nbsp;
@@ -26,6 +24,8 @@
 | **Core Logic Modules** | `src/logic/industrialReportStage1.ts`<br>`src/logic/industrialReportStage2.ts`<br>`src/logic/gateCore.ts` |
 
 ---
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+
 
 ## Abstract
 
@@ -37,7 +37,6 @@ Modern industrial and environmental monitoring pipelines often conflate raw sens
 
 Together, these modules establish a reproducible, pure-functional pipeline that groups multi-stream telemetry, detects proportional mean deviations, computes weighted system health scores, flags underperforming operational sites, and enforces four-tier access resolution. We also present an end-to-end numerical walkthrough, exported TypeScript contracts, and architectural hardening priorities required for production deployment.
 
----
 
 ### Executive Reference: System Constants & Decision Thresholds
 
@@ -51,11 +50,12 @@ Together, these modules establish a reproducible, pure-functional pipeline that 
 | **Site Flagging Cutoff** | `complianceScore < 60` | `Stage 2` | Appends underperforming site ID to `flaggedSites` |
 | **Health & Carbon Alerts** | $H < 70$ / `carbonTotal > 500` | `Stage 2` | Emits targeted operational remediation recommendations |
 | **Authorization Tiers** | Levels `1` – `4` (`null` default) | `Gate Core` | Resolves operator privilege tier from allowlisted credentials |
-
+```
 <p align="center">
   <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
 </p>
-
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+```
 ## Table of Contents
 
 - [1. System Overview & Architectural Scope](#1-system-overview--architectural-scope)
@@ -119,6 +119,7 @@ flowchart LR
 <p align="center">
   <img width="1800" height="17" alt="traditional stick" src="https://github.com41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
 </p>
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 ## 2. Stage 1: Stream Aggregation & Relative Deviation Detection
 
@@ -172,6 +173,7 @@ COMPLIANCE	5	EVENTS	CO-3 = 3	1	Deviation $> 20%$
 ASSET	5	%	A-3 = 40	1	Deviation $> 20%$
 Total	$N = 30$	—	6 Outliers	$A_{\text{total}} = 6$	CRITICAL ($6 > 3$)
 
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 3. Stage 2: Composite Compliance Scoring & Site Synthesis
 
@@ -212,6 +214,8 @@ $$H = \text{round}\big(0.60 \cdot \bar{C}{\text{site}} + 0.40 \cdot 60\big) = \t
 4. Site Compliance Action:
 Because SITE-B reports complianceScore = 58 < 60, flaggedSites resolves to ['SITE-B'] and triggers a targeted site audit recommendation.
 
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+
 4. Gate Authorization & Privilege Resolution
 
 The gateCore.ts module models deterministic access control across four discrete privilege tiers (AccessLevel $\in {1, 2, 3, 4}$) resolved from an explicit allowlist table:
@@ -237,6 +241,7 @@ Hardening Area	Current Behavior	Recommended Production Remediation
 4. Verification Flag & Stream Key Normalization	IndustrialRecord.verified is typed on the record interface but not filtered or weighted during aggregation; stream lookups require exact uppercase keys.	Enforce .toUpperCase() key normalization and add a configurable policy flag to exclude or down-weight verified === false observations.
 5. Gate Credential Security	VALID_CODES are stored as static strings, and resolveAccessLevel defaults to tier 1 if invoked directly outside authorizeGate.	Move credential verification server-side using cryptographic tokens, constant-time comparison, and strict null fallback on unknown inputs.
 
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 6. TypeScript Interface & Contract Reference
 
@@ -291,10 +296,14 @@ operatorId: string | null;
 timestamp: string;
 }
 ```
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 
 7. Reference & Attribution
 
 • Corporate Entity: EARTH—I PTY LTD (Western Australia)
 • Director: Gerard Lamaro
 • Registrations: ACN 698 220 692  ·  ABN 15 698 220 692
+
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
+
 • Source Modules: src/logic/industrialReportStage1.ts, src/logic/industrialReportStage2.ts, src/logic/gateCore.ts
