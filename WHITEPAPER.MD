@@ -1,6 +1,5 @@
 <p align="center">
-  <!-- TIP: Drag your logo into a GitHub issue comment box and replace this src with the permanent https://github.com... URL -->
-
+<img width="360" alt="EI Constellation Moon Logo" src="https://github.com/user-attachments/assets/70f8b0fc-c8f2-418d-b3c2-c241ec4fb355" />
 </p>
 
 <p align="center">
