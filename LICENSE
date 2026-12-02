@@ -1,0 +1,45 @@
+PROPRIETARY SOFTWARE AND ARCHITECTURE LICENSE
+CONSTELLATION OS™
+
+Copyright (c) 2026 EARTH—I PTY LTD (Western Australia).
+Director / Author: Gerard Lamaro
+ACN: 698 220 692 | ABN: 15 698 220 692
+Contact: LEGAL@EARTHI.LTD | Web: https://earthi.ltd
+
+ALL RIGHTS RESERVED.
+
+1. GRANT OF PROPRIETARY RIGHTS
+This repository, including all source code, TypeScript modules, algorithms,
+data schemas, system specifications, prompt suites, visual assets, and
+accompanying documentation for CONSTELLATION OS™ (the "Software"), is the
+exclusive proprietary property of EARTH—I PTY LTD.
+
+2. RESTRICTIONS
+Except as expressly authorized in writing by EARTH—I PTY LTD, no person or
+entity may:
+  (a) copy, reproduce, publish, distribute, sublicense, lease, lend, or
+      transfer the Software or any portion thereof;
+  (b) modify, adapt, translate, reverse engineer, decompile, disassemble, or
+      create derivative works based upon the Software;
+  (c) use the Software, its architecture, or its outputs to train, fine-tune,
+      benchmark, or improve third-party artificial intelligence or machine
+      learning models; or
+  (d) remove, alter, or obscure any copyright, trademark, attribution, or
+      proprietary notices contained within the Software.
+
+3. TRADEMARKS AND SOVEREIGNTY NOTICES
+EARTH—I™, CONSTELLATION OS™, and associated brand, system, and framework
+designations are trademarks or trade names of EARTH—I PTY LTD. Nothing in
+this License grants any license or right to use any trademark, logo, or
+identifier of EARTH—I PTY LTD without prior written consent.
+
+4. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+EARTH—I PTY LTD OR ITS DIRECTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE.
+
+5. GOVERNING LAW
+This License is governed by and construed in accordance with the laws in
+force in Western Australia, Australia.

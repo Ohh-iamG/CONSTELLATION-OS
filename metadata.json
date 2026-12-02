@@ -1,0 +1,8 @@
+{
+  "name": "Constellation OS™",
+  "description": "The Maximus Planetary Intelligence System — 1,000 Domains, 1 Trillion Nodes, 50 Agents, and Planetary Return Engine.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "permissions": []
+}

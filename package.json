@@ -1,0 +1,37 @@
+{
+  "name": "constellation-os",
+  "version": "1.0.0",
+  "description": "CONSTELLATION OS™ — The Maximus Planetary Intelligence System (EARTH—I PTY LTD)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc && vite build",
+    "start": "vite --host 0.0.0.0 --port 3000",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "demo": "tsx src/logic/runConstellationDemo.ts",
+    "test": "node --import tsx --test src/logic/constellation.test.ts"
+  },
+  "author": "Gerard Lamaro <LEGAL@EARTHI.LTD> (EARTH—I PTY LTD)",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  }
+}
