@@ -1,10 +1,10 @@
-```
-<p align="centetr>
-<img width="360" alt="EI Constellation Moon Logo" src="https://github.com/user-attachments/assets/70f8b0fc-c8f2-418d-b3c2-c241ec4fb355" />
+<p align="center">
+  <img width="360" alt="EI Constellation Moon Logo" src="https://github.com/user-attachments/assets/70f8b0fc-c8f2-418d-b3c2-c241ec4fb355" />
+</p>
 
-```
 <h1 align="center">EARTH—I PTY LTD</h1>
-<h1 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h1>
+<h2 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h2>
+
 
 ```
 
