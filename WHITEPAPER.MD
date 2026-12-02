@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">EARTH—I PTY LTD</h1>
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 <h2 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h2>
 
 
@@ -14,6 +15,7 @@
   <strong>Document Reference:</strong> <code>E1-CONSTELLATION-WHITEPAPER-2026-V1</code> &nbsp;|&nbsp;
   <strong>Version:</strong> <code>1.1 (Enhanced Reference Edition)</code> &nbsp;|&nbsp;
   <strong>Jurisdiction:</strong> Western Australia
+<img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/963f6e2f-77ca-421f-a8c2-e3935245fd7b" />
 </p>
 
 ### Document Control & Corporate Metadata
