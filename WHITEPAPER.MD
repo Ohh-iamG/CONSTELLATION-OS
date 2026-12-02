@@ -1,36 +1,91 @@
 <p align="center">
-  <img src="https://private-user-images.githubusercontent.com/94374661/725952803-b576847a-1c9c-4631-9a91-3a524525ab19.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxODQ0NDcsIm5iZiI6MTc5NjE4NDE0NywicGF0aCI6Ii85NDM3NDY2MS83MjU5NTI4MDMtYjU3Njg0N2EtMWM5Yy00NjMxLTlhOTEtM2E1MjQ1MjVhYjE5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjAyVDA0MDIyN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY3NTExMGE5YWU4ZGQ2ZGU0YjY2NTgzOTMzMmJiMTgxMzk2MDVlMWMyMmVhNmJkMmVhODQ3ZDVkNmFkNGUyOWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.4J161_gxjDDlzQcgVtzvxtmnM5om6LEeqWuSYkFiBs0" alt="EI constellation MOON clear back LOGO SPARKLE 26" width="96" height="96" />
+  <img src="https://private-user-images.githubusercontent.com/94374661/725952803-b576847a-1c9c-4631-9a91-3a524525ab19.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxODQ0NDcsIm5iZiI6MTc5NjE4NDE0NywicGF0aCI6Ii85NDM3NDY2MS83MjU5NTI4MDMtYjU3Njg0N2EtMWM5Yy00NjMxLTlhOTEtM2E1MjQ1MjVhYjE5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjAyVDA0MDIyN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY3NTExMGE5YWU4ZGQ2ZGU0YjY2NTgzOTMzMmJiMTgxMzk2MDVlMWMyMmVhNmJkMmVhODQ3ZDVkNmFkNGUyOWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.4J161_gxjDDlzQcgVtzvxtmnM5om6LEeqWuSYkFiBs0" alt="EI constellation MOON clear back LOGO SPARKLE 120" width="120" height="96" />
 </p>
 
-# Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
-**Document Reference:** `E1-CONSTELLATION-WHITEPAPER-2026-V1`  
-**System Operator:** EARTH—I PTY LTD (Western Australia) · **Director:** Gerard Lamaro · **ACN:** 698 220 692 · **ABN:** 15 698 220 692  
-**Repository:** `Ohh-iamG/CONSTELLATION-OS-` (`src/logic/industrialReportStage1.ts`, `src/logic/industrialReportStage2.ts`, `src/logic/gateCore.ts`)
+<h1 align="center">EARTH—I PTY LTD</h1>
+<h3 align="center">Technical White Paper: Deterministic Industrial Telemetry Aggregation, Composite Health Scoring, and Tiered Gate Authorization in CONSTELLATION-OS-</h3>
+
+<p align="center">
+  <strong>Document Reference:</strong> <code>E1-CONSTELLATION-WHITEPAPER-2026-V1</code> &nbsp;|&nbsp;
+  <strong>Version:</strong> <code>1.0 (Production Baseline)</code> &nbsp;|&nbsp;
+  <strong>Jurisdiction:</strong> Western Australia
+</p>
+
+### Document Control & Corporate Metadata
+
+| Attribute | Specification |
+| :--- | :--- |
+| **System Operator** | **EARTH—I PTY LTD** (Western Australia) |
+| **Director** | Gerard Lamaro |
+| **Corporate Identifiers** | **ACN:** `698 220 692` &nbsp;·&nbsp; **ABN:** `15 698 220 692` |
+| **Source Repository** | `Ohh-iamG/CONSTELLATION-OS-` |
+| **Core Logic Modules** | `src/logic/industrialReportStage1.ts`<br>`src/logic/industrialReportStage2.ts`<br>`src/logic/gateCore.ts` |
 
 ---
 
 ## Abstract
 
-Modern industrial and environmental monitoring pipelines often conflate raw sensor ingestion with operational risk evaluation and access control. This paper documents the deterministic software architecture implemented across three core modules of **CONSTELLATION-OS-**: **Stage 1 Raw Industrial Data Aggregation** (`industrialReportStage1.ts`), **Stage 2 Composite Site & System Health Synthesis** (`industrialReportStage2.ts`), and **Tiered Cryptographic/Code Gate Authorization** (`gateCore.ts`). Together, these modules establish a reproducible, pure-functional pipeline that groups multi-stream telemetry, detects proportional mean deviations, computes weighted system health scores, flags underperforming operational sites, and enforces four-tier access resolution. We also analyze edge-case behaviors, numerical properties, and architectural hardening opportunities required for production deployment.
+Modern industrial and environmental monitoring pipelines often conflate raw sensor ingestion with operational risk evaluation and access control. This paper documents the deterministic software architecture implemented across three core modules of **CONSTELLATION-OS-**:
+
+1. **Stage 1 Raw Industrial Data Aggregation** (`industrialReportStage1.ts`)
+2. **Stage 2 Composite Site & System Health Synthesis** (`industrialReportStage2.ts`)
+3. **Tiered Cryptographic / Code Gate Authorization** (`gateCore.ts`)
+
+Together, these modules establish a reproducible, pure-functional pipeline that groups multi-stream telemetry, detects proportional mean deviations, computes weighted system health scores, flags underperforming operational sites, and enforces four-tier access resolution. We also analyze edge-case behaviors, numerical properties, and architectural hardening opportunities required for production deployment.
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
+
+## Table of Contents
+
+- [1. System Overview & Architectural Scope](#1-system-overview--architectural-scope)
+- [2. Stage 1: Stream Aggregation & Relative Deviation Detection](#2-stage-1-stream-aggregation--relative-deviation-detection)
+  - [2.1 Data Model](#21-data-model)
+  - [2.2 Mathematical Formulation](#22-mathematical-formulation)
+  - [2.3 Empirical Walkthrough on `MOCK_INDUSTRIAL_RECORDS`](#23-empirical-walkthrough-on-mock_industrial_records)
+- [3. Stage 2: Composite Compliance Scoring & Site Synthesis](#3-stage-2-composite-compliance-scoring--site-synthesis)
+  - [3.1 Stream Anomaly-to-Score Mapping (`scoreCompliance`)](#31-stream-anomaly-to-score-mapping-scorecompliance)
+  - [3.2 Composite System Health & Carbon Accounting (`buildStage2Report`)](#32-composite-system-health--carbon-accounting-buildstage2report)
+- [4. Gate Authorization & Privilege Resolution](#4-gate-authorization--privilege-resolution)
+- [5. Methodological Limitations & Engineering Hardening Notes](#5-methodological-limitations--engineering-hardening-notes)
+- [6. Reference & Attribution](#6-reference--attribution)
 
 ---
 
 ## 1. System Overview & Architectural Scope
 
-The three modules form a sequential, deterministic decision pipeline:
+The three modules form a sequential, deterministic decision pipeline designed to decouple telemetry ingestion from executive risk synthesis and operator access enforcement:
 
-* **Stage 1 (`aggregateStream`, `buildStage1Report`)** ingests discrete `IndustrialRecord` observations across operational streams (`ENERGY`, `WATER`, `CARBON`, `LABOR`, `COMPLIANCE`, `ASSET`), computes summary statistics (`min`, `max`, `mean`, `lastUpdated`), flags relative deviations exceeding a **20%** threshold around each stream's arithmetic mean, and assigns a coarse report status (`CLEAN`, `WARNING`, `CRITICAL`).
+```text
+┌─────────────────────────────┐      ┌─────────────────────────────┐      ┌─────────────────────────────┐
+│   STAGE 1: TELEMETRY        │      │   STAGE 2: SITE SYNTHESIS   │      │   GATE CORE: ACCESS         │
+│   industrialReportStage1.ts │ ───▶ │   industrialReportStage2.ts │ ───▶ │   gateCore.ts               │
+├─────────────────────────────┤      ├─────────────────────────────┤      ├─────────────────────────────┤
+│ • Group records by stream   │      │ • Map anomaly density       │      │ • Validate operator codes   │
+│ • Compute min, max, mean    │      │ • Blend site & stream score │      │ • Resolve 4 privilege tiers │
+│ • Flag > 20% mean deviation │      │ • Sum CARBON emissions      │      │ • Emit ISO-8601 state       │
+│ • Classify severity status  │      │ • Flag sites < 60 score     │      │                             │
+└─────────────────────────────┘      └─────────────────────────────┘      └─────────────────────────────┘
+```
+
+* **Stage 1 (`aggregateStream`, `buildStage1Report`)** ingests discrete `IndustrialRecord` observations across six operational streams (`ENERGY`, `WATER`, `CARBON`, `LABOR`, `COMPLIANCE`, `ASSET`), computes summary statistics (`min`, `max`, `mean`, `lastUpdated`), flags relative deviations exceeding a **20%** threshold around each stream's arithmetic mean, and assigns a coarse report status (`CLEAN`, `WARNING`, `CRITICAL`).
 * **Stage 2 (`scoreCompliance`, `buildStage2Report`)** combines stream-level anomaly density with site-level `SiteProfile` records (incorporating operational status, compliance score, carbon index, and energy efficiency rating) to calculate a composite `systemHealthScore`, aggregate total carbon emissions across the `CARBON` stream, identify sites scoring below a **60** compliance threshold, and emit prescriptive operational recommendations.
-* **Gate Core (`resolveAccessLevel`, `authorizeGate`)** validates operator access codes against an allowlist (`EARTH-ADMIN`, `INDUSTRIAL-01`, `OS-ROOT`, `GATE-OPEN`) and resolves deterministic privilege tiers (`1` through `4`) with ISO-8601 timestamps.
+* **Gate Core (`resolveAccessLevel`, `authorizeGate`)** validates operator access codes against an allowlist (`EARTH-ADMIN`, `INDUSTRIAL-01`, `OS-ROOT`, `GATE-OPEN`) and resolves deterministic privilege tiers (`1` through `4`) stamped with ISO-8601 timestamps.
 
----
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 ## 2. Stage 1: Stream Aggregation & Relative Deviation Detection
 
 ### 2.1 Data Model
 
-Each observation is represented by `IndustrialRecord`:
+Each discrete telemetry observation is modeled by the `IndustrialRecord` interface:
 
 | Field | Type | Semantic Role |
 | :--- | :--- | :--- |
@@ -43,92 +98,58 @@ Each observation is represented by `IndustrialRecord`:
 | `siteId` | `string` | Originating operational site identifier (e.g., `SITE-A`, `SITE-B`) |
 | `verified` | `boolean` | Verification flag carried on input records |
 
+---
+
 ### 2.2 Mathematical Formulation
 
-For a stream $s$ containing $N_s = |\mathcal{R}_s|$ observations $\{x_{s,1}, x_{s,2}, \dots, x_{s,N_s}\}$:
+For a telemetry stream $s$ containing $N_s = |\mathcal{R}_s|$ observations $\{x_{s,1}, x_{s,2}, \dots, x_{s,N_s}\}$:
 
-* **Arithmetic Mean ($\mu_s$):**
-  $$\mu_s = \frac{1}{N_s} \sum_{i=1}^{N_s} x_{s,i} \quad (\text{for } N_s > 0,\text{ else } 0)$$
+1. **Arithmetic Mean ($\mu_s$):**
+   $$\mu_s = \frac{1}{N_s} \sum_{i=1}^{N_s} x_{s,i} \quad (\text{for } N_s > 0,\text{ else } 0)$$
 
-* **Extrema & Recency:** $\min_s = \min_i x_{s,i}$, $\max_s = \max_i x_{s,i}$, and `lastUpdated` tracks the lexicographically/chronologically greatest timestamp string observed in $\mathcal{R}_s$.
+2. **Extrema & Recency:**
+   $$\min_s = \min_{i} x_{s,i}, \qquad \max_s = \max_{i} x_{s,i}$$
+   The `lastUpdated` field tracks the lexicographically and chronologically greatest ISO-8601 timestamp string observed in $\mathcal{R}_s$.
 
-* **Relative Mean Deviation Anomaly Rule:** When $\mu_s \neq 0$, each record $x_{s,i}$ is tested for relative dispersion from the stream mean:
-  $$\delta_{s,i} = \frac{|x_{s,i} - \mu_s|}{|\mu_s|}$$
-  A record increments `anomalyCount` ($A_s$) whenever $\delta_{s,i} > 0.20$ (**20%**).
+3. **Relative Mean Deviation Anomaly Rule:**
+   When $\mu_s \neq 0$, each record $x_{s,i}$ is evaluated for proportional dispersion from the stream mean:
+   $$\delta_{s,i} = \frac{|x_{s,i} - \mu_s|}{|\mu_s|}$$
+   A record increments `anomalyCount` ($A_s$) whenever $\delta_{s,i} > 0.20$ (**20%**).
 
-* **Stage 1 Report Severity Classification:** Across all aggregated streams, total anomalies $A_{\text{total}} = \sum_s A_s$ map to `Stage1ReportStatus`:
-  $$\text{status} = \begin{cases} \text{CRITICAL}, & A_{\text{total}} > 3 \\ \text{WARNING}, & 0 < A_{\text{total}} \le 3 \\ \text{CLEAN}, & A_{\text{total}} = 0 \end{cases}$$
+4. **Stage 1 Report Severity Classification:**
+   Across all aggregated streams, total anomalies $A_{\text{total}} = \sum_s A_s$ map deterministically to `Stage1ReportStatus`:
+   $$\text{status} = \begin{cases} \text{CRITICAL}, & A_{\text{total}} > 3 \\ \text{WARNING}, & 0 < A_{\text{total}} \le 3 \\ \text{CLEAN}, & A_{\text{total}} = 0 \end{cases}$$
+
+---
 
 ### 2.3 Empirical Walkthrough on `MOCK_INDUSTRIAL_RECORDS`
 
-In the provided 30-record mock dataset (5 records per stream across 6 streams), each stream contains one injected spike/dip (`E-3 = 1600`, `W-4 = 130`, `C-3 = 90`, `L-3 = 200`, `CO-3 = 3`, `A-3 = 40`). Because each stream has 5 points, an outlier shifts $\mu_s$ toward itself while still exceeding the **20%** relative deviation bound in every stream ($A_{\text{total}} = 6 > 3$), yielding `status = 'CRITICAL'`.
+In the 30-record baseline dataset (`5` records per stream across `6` streams), each stream contains one injected spike or dip (`E-3 = 1600`, `W-4 = 130`, `C-3 = 90`, `L-3 = 200`, `CO-3 = 3`, `A-3 = 40`). Because each stream contains five observations, a single outlier shifts $\mu_s$ toward itself while still exceeding the **20%** relative deviation bound in every stream:
 
----
+$$A_{\text{total}} = 6 > 3 \implies \text{status} = \texttt{'CRITICAL'}$$
+
+<p align="center">
+  <img width="1800" height="17" alt="traditional stick" src="https://github.com/user-attachments/assets/41220a9c-61b8-4ad6-8b82-31d151abe4e1" />
+</p>
 
 ## 3. Stage 2: Composite Compliance Scoring & Site Synthesis
 
 ### 3.1 Stream Anomaly-to-Score Mapping (`scoreCompliance`)
 
-Given an array of `AggregatedStream` objects with total records $N = \sum_s N_s$ and total anomalies $A = \sum_s A_s$ (where $N > 0$):
+Given an array of `AggregatedStream` objects with total observations $N = \sum_s N_s$ and total anomalies $A = \sum_s A_s$ (where $N > 0$):
 
-* **Anomaly Ratio:** $r = \frac{A}{N}$
+* **Global Anomaly Ratio:**
+  $$r = \frac{A}{N}$$
+
 * **Linear Penalty & Clamping:**
-  $$\text{score}_{\text{stream}} = \text{clamp}_{[0, 100]}\Big(\text{round}\big(100 \cdot (1 - 2r)\big)\Big)$$
-  This formulation applies a **2×** multiplier to the anomaly ratio $r$, meaning a **50%** anomaly rate across all records drives the stream compliance score to `0`.
 
-### 3.2 Composite System Health & Carbon Accounting (`buildStage2Report`)
+$$\text{score}{\text{stream}} = \text{clamp}{[0, 100]}\Big(\text{round}\big(100 \cdot (1 - 2r)\big)\Big)$$
+Sensitivity Property: This formulation applies a 2× linear penalty multiplier to the global anomaly ratio $r$. Consequently, an anomaly rate of 50% ($r = 0.50$) across ingested records drives $\text{score}_{\text{stream}}$ to 0.
 
-Stage 2 synthesizes stream telemetry with `SiteProfile` records (`complianceScore`, `carbonIndex`, `energyEfficiencyRating`, `operationalStatus`):
+3.2 Composite System Health & Carbon Accounting (buildStage2Report)
 
-* **Mean Site Compliance ($\bar{C}_{\text{site}}$):** Mean of `site.complianceScore` across `SITES` (defaulting to `100` when empty), rounded to the nearest integer in the output report.
-* **Composite System Health Score ($H$):** Weighted blend of mean site compliance (**60%**) and stream-derived compliance score (**40%**):
-  $$H = \text{round}\big(0.60 \cdot \bar{C}_{\text{site}} + 0.40 \cdot \text{score}_{\text{stream}}\big)$$
-* **Carbon Total (`carbonTotal`):** Computed from the `CARBON` stream as $\mu_{\text{CARBON}} \times N_{\text{CARBON}}$ (or `0` if no `CARBON` stream is present).
-* **Site Flagging & Rule-Based Recommendations:**
-  * Any site with `complianceScore < 60` is added to `flaggedSites` (in `MOCK_SITE_PROFILES`, `SITE-B` at `58` is flagged).
-  * Recommendations conditionally evaluate `systemHealthScore < 70`, `carbonTotal > 500`, and `flaggedSites.length > 0`.
-
----
-
-## 4. Gate Authorization & Privilege Resolution
-
-`gateCore.ts` models access control via four discrete privilege tiers (`AccessLevel` $\in \{1, 2, 3, 4\}$) resolved from an explicit code table:
-
-| Access Code | Resolved `AccessLevel` | Role / Tier Semantics |
-| :--- | :---: | :--- |
-| `'EARTH-ADMIN'` | `4` | Highest administrative privilege |
-| `'OS-ROOT'` | `3` | Operating-system root privilege |
-| `'INDUSTRIAL-01'` | `2` | Industrial operational tier |
-| `'GATE-OPEN'` | `1` | Baseline gate access |
-| *(any other string)* | `null` (`gateUnlocked: false`) | Denied (`operatorId: null`, `accessLevel: null`) |
-
-Every call to `authorizeGate(code)` returns a fresh `GateState` snapshot stamped with `new Date().toISOString()`.
-
----
-
-## 5. Methodological Limitations & Engineering Hardening Notes
-
-For scientific rigor and production readiness, five edge cases in the current logic warrant attention:
-
-* **Mean Masking in Anomaly Detection:** Because anomalies are tested against the un-trimmed stream mean $\mu_s$, extreme values pull $\mu_s$ toward the outlier (and can inflate $\mu_s$ enough to mask smaller secondary anomalies or create borderline threshold sensitivity). Robust estimators such as median/MAD or rolling baselines are stronger for noisy industrial time series.
-* **Lexicographic vs. Chronological Timestamp Comparison:** Comparing ISO-8601 strings with `>` works for uniform UTC strings (`...Z`), but mixed timezone offsets or non-normalized formats can sort inaccurately unless parsed into epoch milliseconds (`Date.parse`).
-* **Carbon Total Formula & Units:** Computing `CARBON` stream total as `avgValue * totalRecords` equals the raw sum of `CARBON` values ($\sum x_{\text{CARBON},i}$), whereas `SiteProfile` also carries a separate `carbonIndex` field that is not yet blended into `carbonTotal` or `systemHealthScore`.
-* **Unchecked `verified` Flag & Duplicate Stream Keys:** `IndustrialRecord.verified` is typed as a boolean but not filtered or weighted during aggregation, and `streamName` is resolved via `STREAM_NAME_MAP[streamId] ?? streamId` (requiring exact uppercase keys).
-* **Code-Based Gate Security:** In `gateCore.ts`, `VALID_CODES` are hardcoded client-side strings and `resolveAccessLevel` falls back to `1` for `'GATE-OPEN'` or any default string if called directly outside `authorizeGate`. In production, gate verification should pair server-side validation, constant-time/cryptographic token checks, and strict non-allowlisted input rejection.
-
----
-
-## 6. Reference & Attribution
-
-* **Organization:** EARTH—I PTY LTD (Western Australia)
-* **Director:** Gerard Lamaro
-* **Identifiers:** ACN 698 220 692 · ABN 15 698 220 692
-* **Modules Analyzed:** `src/logic/industrialReportStage1.ts`, `src/logic/industrialReportStage2.ts`, `src/logic/gateCore.ts`
-
-
-```
-
-
+Stage 2 synthesizes stream-level telemetry with SiteProfile records (complianceScore, carbonIndex, energyEfficiencyRating, operationalStatus):
+• Mean Site Compliance ($\bar{C}_{\text{site}}$):
 Arithmetic mean of site.complianceScore across SITES (defaulting to 100 when empty), rounded to the nearest integer in the output report.
 • Composite System Health Score ($H$):
 Weighted linear blend of mean site compliance (60%) and stream-derived compliance score (40%):
@@ -170,10 +191,5 @@ Hardening Area	Current Behavior	Recommended Production Remediation
 • Corporate Entity: EARTH—I PTY LTD (Western Australia)
 • Director: Gerard Lamaro
 • Registrations: ACN 698 220 692  ·  ABN 15 698 220 692
-• Source Modules: src/logic/industrialReportStage1.ts, src/logic/industrialReportStage2.ts, src/logic/gateCore.ts
 
-<FollowUp>
-Once you commit `WHITEPAPER.MD`, let me know if you want to:
-* **Commit the logo image** into the repo (e.g., `assets/logo.png`) so the header image link never expires
-* **Implement the Section 5 hardening fixes** across `industrialReportStage1.ts`, `industrialReportStage2.ts`, and `gateCore.ts`
-</FollowUp>
+• Source Modules: src/logic/industrialReportStage1.ts, src/logic/industrialReportStage2.ts, src/logic/gateCore.ts
